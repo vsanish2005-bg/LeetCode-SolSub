@@ -2,7 +2,8 @@ class Solution:
     def countPyramids(self, grid: List[List[int]]) -> int:
         m, n = len(grid), len(grid[0])
 
-        if m < 3 or n < 3:
+        # A height-2 pyramid needs 2 rows and 3 columns.
+        if m < 2 or n < 3:
             return 0
 
         ans = 0
