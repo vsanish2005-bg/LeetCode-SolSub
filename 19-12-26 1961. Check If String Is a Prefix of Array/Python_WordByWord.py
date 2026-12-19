@@ -1,3 +1,5 @@
+from typing import List
+
 class Solution:
     def isPrefixString(self, s: str, words: List[str]) -> bool:
         i = 0
