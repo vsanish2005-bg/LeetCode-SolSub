@@ -1,0 +1,16 @@
+class Solution:
+    def isPrefixString(self, s: str, words: List[str]) -> bool:
+        i = 0
+
+        for word in words:
+            # Check whether this entire word matches at the current position.
+            if not s.startswith(word, i):
+                return False
+
+            i += len(word)
+
+            # Return only after consuming a complete word.
+            if i == len(s):
+                return True
+
+        return False
