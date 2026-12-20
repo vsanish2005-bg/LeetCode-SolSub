@@ -5,4 +5,5 @@ This Repo is used for submission of the solutions for daily LeetCode problems st
 
 | Date | Problem | Java | Python3 | Rust | Explanation |
 |---|---|---|---|---|---|
+| 20-12-2026 | [2104. Sum of Subarray Ranges](./20-12-26 2104. Sum of Subarray Ranges/) | [Java](./20-12-26 2104. Sum of Subarray Ranges/Solution-Java-O1.java) | [Python3](./20-12-26 2104. Sum of Subarray Ranges/Solution-Python3-O1.py) | [Rust](./20-12-26 2104. Sum of Subarray Ranges/Solution-Rust-O1.rs) | [Explanation](./20-12-26 2104. Sum of Subarray Ranges/explanation.md) |
 | 18-12-2026 | [3500. Minimum Cost to Divide Array Into Subarrays](./18-12-26 3500. Minimum Cost to Divide Array Into Subarrays/) | [Java](./18-12-26 3500. Minimum Cost to Divide Array Into Subarrays/Solution-Java-O1.java) | [Python3](./18-12-26 3500. Minimum Cost to Divide Array Into Subarrays/Solution-Python3-O1.py) | [Rust](./18-12-26 3500. Minimum Cost to Divide Array Into Subarrays/Solution-Rust-O1.rs) | [Explanation](./18-12-26 3500. Minimum Cost to Divide Array Into Subarrays/explanation.md) |
