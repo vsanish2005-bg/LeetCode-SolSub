@@ -3,6 +3,7 @@ This Repo is used for submission of the solutions for daily LeetCode problems st
 
 ## Daily Solutions
 
+| 29-12-2026 | [3530. Maximum Profit from Valid Topological Order in DAG](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) | [Java](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/Solution-Java-O1.java) | [Python3](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/Solution-Python3-O1.py) | [Rust](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/Solution-Rust-O1.rs) | [Explanation](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/explanation.md) |
 | Date | Problem | Java | Python3 | Rust | Explanation |
 |---|---|---|---|---|---|
 | 27-12-2026 | [3894. Traffic Signal Color](./27-12-26%203894.%20Traffic%20Signal%20Color/) | [Java](./27-12-26%203894.%20Traffic%20Signal%20Color/Solution-Java-O1.java) | [Python3](./27-12-26%203894.%20Traffic%20Signal%20Color/Solution-Python3-O1.py) | [Rust](./27-12-26%203894.%20Traffic%20Signal%20Color/Solution-Rust-O1.rs) | [Explanation](./27-12-26%203894.%20Traffic%20Signal%20Color/explanation.md) |
