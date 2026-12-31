@@ -3,6 +3,7 @@ This Repo is used for submission of the solutions for daily LeetCode problems st
 
 ## Daily Solutions
 
+| 31-12-2026 | [1791. Find Center of Star Graph](./31-12-26%201791.%20Find%20Center%20of%20Star%20Graph/) | [Java](./31-12-26%201791.%20Find%20Center%20of%20Star%20Graph/Solution-Java-O1.java) | [Python3](./31-12-26%201791.%20Find%20Center%20of%20Star%20Graph/Solution-Python3-O1.py) | [Rust](./31-12-26%201791.%20Find%20Center%20of%20Star%20Graph/Solution-Rust-O1.rs) | [Explanation](./31-12-26%201791.%20Find%20Center%20of%20Star%20Graph/explanation.md) |
 | 29-12-2026 | [3530. Maximum Profit from Valid Topological Order in DAG](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/) | [Java](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/Solution-Java-O1.java) | [Python3](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/Solution-Python3-O1.py) | [Rust](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/Solution-Rust-O1.rs) | [Explanation](./29-12-26%203530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/explanation.md) |
 | Date | Problem | Java | Python3 | Rust | Explanation |
 |---|---|---|---|---|---|
